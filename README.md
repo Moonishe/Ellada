@@ -10,9 +10,27 @@
 
 **English** · [Русский](README.ru.md) · [Attic Calendar & Versioning](CALENDAR.md)
 
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="docs/screenshots/project_alpha_light.webp">
+  <img src="docs/screenshots/project_alpha_dark.webp" alt="project_alpha α 0.0.0.1 — Fluid Liquid Glass 2.0">
+</picture>
+
 </div>
 
 ---
+
+## Visual Preview — `project_alpha` (`α 0.0.0.1` «Исток»)
+
+<div align="center">
+<table>
+<tr>
+<td><img src="docs/screenshots/project_alpha_lookup.webp" alt="Interactive Liquid Glass Wikipedia & GitHub lookup bar"></td>
+<td><img src="docs/screenshots/project_alpha_settings.webp" alt="Compact Ghost Mode & Privacy settings"></td>
+</tr>
+</table>
+</div>
 
 ## Ecosystem Projects
 

@@ -10,9 +10,27 @@
 
 [English](README.md) · **Русский** · [Аттический календарь версий](CALENDAR.md)
 
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="docs/screenshots/project_alpha_light.webp">
+  <img src="docs/screenshots/project_alpha_dark.webp" alt="project_alpha α 0.0.0.1 — Fluid Liquid Glass 2.0">
+</picture>
+
 </div>
 
 ---
+
+## Внешний вид — `project_alpha` (`α 0.0.0.1` «Исток»)
+
+<div align="center">
+<table>
+<tr>
+<td><img src="docs/screenshots/project_alpha_lookup.webp" alt="Интерактивная стеклянная панель поиска Wikipedia и GitHub"></td>
+<td><img src="docs/screenshots/project_alpha_settings.webp" alt="Настройки приватности и Режим призрака"></td>
+</tr>
+</table>
+</div>
 
 ## Проекты экосистемы
 
